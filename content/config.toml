@@ -1,48 +1,47 @@
 [site]
-title = "Jiale Liu"
-description = "PhD student at the University of Example."
+title = "Physics is beautiful!"
+description = "PhD researcher in the Gravity Laboratory at the University of Manchester."
 favicon = "/favicon.svg"
-last_updated = "November 18, 2025"
+last_updated = "December 2026"
 
 [author]
-name = "Jiale Liu"
-title = "PhD Student"
-institution = "University of Example"
+name = "Hao Hu"
+title = "PhD Researcher"
+institution = "University of Manchester"
 avatar = "/bio.jpg"
 
 [social]
-# Contact information (leave blank or delete to hide)
-
-email = "john.doe@example.com"
-location = "City, Country"
-location_url = "https://maps.google.com"
+# Fill in your links when they are ready.
+email = "hao.hu-6@postgrad.manchester.ac.uk"
+location = "Manchester, UK"
+location_url = "https://www.google.com/maps/search/?api=1&query=Photon+Science+Institute+Alan+Turing+Building+Manchester+M13+9PL"
 location_details = [
-  "Room 123, Science Building,",
-  "University Avenue, City, Country"
+  "Photon Science Institute",
+  "Alan Turing Building",
+  "The University of Manchester",
+  "Oxford Road, Manchester, M13 9PL",
+  "United Kingdom"
 ]
-google_scholar = "https://scholar.google.com"
-orcid = "https://orcid.org"
-github = "https://github.com"
-linkedin = "https://linkedin.com"
+inspire = "https://inspirehep.net/authors/2862229"
+orcid = "https://orcid.org/0009-0009-6767-1283"
+github = "https://github.com/Haohuphysics"
+linkedin = ""
 
 [features]
 # Show a like button on the about page
-enable_likes = true
+enable_likes = false
 
 # Display all subpages on a single page
 enable_one_page_mode = false
 
 [i18n]
-enabled = true
+enabled = false
 locales = ["zh", "en"]
 default_locale = "en"
-# "auto" means the locale will be determined by the browser's language setting, "fixed" means the locale will be fixed to the default locale (but can be switched still, if you want to disable, set "enable=false")
-mode = "auto"
+mode = "fixed"
 fixed_locale = "en"
-# If true, PRISM will remember user's language preference in browser's localStorage
 persist = true
-# Show a language switcher on the top right corner
-switcher = true
+switcher = false
 
 [i18n.labels]
 zh = "中文"
@@ -65,18 +64,6 @@ title = "Teaching"
 type = "page"
 target = "teaching"
 href = "/teaching"
-
-[[navigation]]
-title = "Awards"
-type = "page"
-target = "awards"
-href = "/awards"
-
-[[navigation]]
-title = "Services"
-type = "page"
-target = "services"
-href = "/services"
 
 [[navigation]]
 title = "CV"

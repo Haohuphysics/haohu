@@ -1,5 +1,9 @@
-I am a PhD student at the School of Science, University of Example, advised by [Prof. Advisor One](https://example.com) and [Dr. Advisor Two](https://example.com).
+I am a first-year PhD student in the [Gravity Laboratory](https://www.gravitylaboratory.com/) at the University of Manchester, supervised by Prof. Silke Weinfurtner and Dr. Sam Patrick.
 
-Prior to this, I obtained a BSc degree with First Class Honours in Natural Science from the University of Example.
+My research interests include gravitational physics, quantum field theory in curved spacetime, and holographic fluids.
 
-My current research focuses on investigating the mathematical principles of natural philosophy.
+Before joining Manchester, I obtained my MSc in Theoretical Physics at the Karlsruhe Institute of Technology (KIT). At KIT, I worked with Dr. Jens Boos in the [Institute for Theoretical Physics](https://www.itp.kit.edu/research/boos). For my master's thesis, I studied neutrino propagation in gravitational fields under the supervision of [Prof. Thomas Schwetz](https://www.iap.kit.edu/astroparticle_theory/english/index.php) and Dr. Jens Boos.
+
+I obtained my BSc in Physics from the University of Science and Technology of China.
+
+[INSPIRE-HEP](https://inspirehep.net/authors/2862229?ui-citation-summary=true) · [ORCID](https://orcid.org/0009-0009-6767-1283)

@@ -1,10 +1,30 @@
 type = "card"
 title = "Teaching"
-description = "Courses I have taught or assisted with."
+description = "Teaching experience in university courses and private tutoring."
 
 [[items]]
-title = "Example Course"
+title = "Fundamentals of String Theory"
 subtitle = "Teaching Assistant"
-date = "2024"
-content = "Description of the course and responsibilities. Content of this course can be found [here](https://example.com)."
-tags = ["Undergraduate", "CS"]
+date = "September – December 2023"
+content = """
+Assisted with an undergraduate course based on Barton Zwiebach's string theory textbook. I graded exercises and organised problem-solving sessions and discussions every two weeks.
+"""
+tags = ["Undergraduate", "String Theory"]
+
+[[items]]
+title = "Complex Functions"
+subtitle = "Teaching Assistant"
+date = "March – July 2023"
+content = """
+Assisted with an undergraduate course using *Complex Variables* by Ablowitz and Fokas. I graded exercises, hosted problem-solving sessions and discussions, and assisted with the grading of the midterm and final examinations.
+"""
+tags = ["Undergraduate", "Mathematics"]
+
+[[items]]
+title = "University Entrance Examination Tutoring"
+subtitle = "Private Tutor · China and Germany"
+date = "Summer and winter holidays"
+content = """
+Provided private tutoring for students preparing for university entrance examinations in China and Germany.
+"""
+tags = ["Private Tutoring", "Exam Preparation"]

@@ -87,6 +87,11 @@ export default function Profile({ author, social, features, researchInterests }:
             href: social.google_scholar,
             icon: AcademicCapIcon,
         }] : []),
+        ...(social.inspire ? [{
+            name: 'INSPIRE-HEP',
+            href: social.inspire,
+            icon: AcademicCapIcon,
+        }] : []),
         ...(social.orcid ? [{
             name: 'ORCID',
             href: social.orcid,
